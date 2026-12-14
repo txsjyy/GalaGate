@@ -7,6 +7,8 @@
     "dev": "pnpm --filter @galagate/web dev",
     "build": "pnpm --filter @galagate/web build",
     "start": "pnpm --filter @galagate/web start",
+    "deploy:build": "pnpm --filter @galagate/web deploy:build",
+    "deploy:start": "pnpm --filter @galagate/web deploy:start",
     "lint": "pnpm --filter @galagate/web lint",
     "typecheck": "pnpm --filter @galagate/web typecheck",
     "db:generate": "pnpm --filter @galagate/web db:generate",

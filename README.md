@@ -14,6 +14,8 @@ The v2 direction covers:
 
 See the implementation plan in [`docs/galagate-v2-technical-plan.md`](docs/galagate-v2-technical-plan.md).
 
+Deployment notes are available in [`docs/digitalocean-deployment.md`](docs/digitalocean-deployment.md).
+
 ## Repository Structure
 
 ```txt
