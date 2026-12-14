@@ -20,13 +20,10 @@ Deployment notes are available in [`docs/digitalocean-deployment.md`](docs/digit
 
 ```txt
 apps/web/      GalaGate v2 Next.js application
-Backend/       Legacy Flask prototype
-CheckIn/       Legacy Next.js check-in prototype
-Lottery/       Legacy Nuxt raffle display prototype
 docs/          Planning and technical documentation
 ```
 
-The legacy folders are kept as reference while v2 is rebuilt in `apps/web`.
+The maintained application lives in `apps/web`. The [legacy-prototypes snapshot](https://github.com/txsjyy/GalaGate/tree/legacy-prototypes) preserves the retired Flask backend, Next.js check-in app and Nuxt raffle display for historical reference. These prototypes have known vulnerable dependencies and should not be deployed.
 
 ## GalaGate v2 Local Development
 
